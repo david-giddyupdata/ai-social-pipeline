@@ -15,6 +15,21 @@ By David Baldwin, GiddyUp Data LLC. Sibling worked examples:
 - [ai-video-pipeline](https://github.com/david-giddyupdata/ai-video-pipeline) (automated training-video production)
 - [ai-documentation-pipeline](https://github.com/david-giddyupdata/ai-documentation-pipeline) (automated course manuals)
 
+## How it works in 30 seconds (and the benefit)
+
+**The benefit:** Promoting technical content consistently across LinkedIn, X, Bluesky, and YouTube Shorts takes real
+time every morning, yet letting a bot auto-publish risks off-voice posts, broken links, and platform policy trouble.
+This pipeline automates the tedious preparation, checking, and monitoring while keeping a human firmly in charge of
+clicking **Post** and **Send**.
+
+1. **Write posts in plain text (`queue/`):** Drafts live in version-controlled text files with a simple CSV schedule.
+2. **Run automated rule checks (`review`):** One command checks lengths, hashtags, links, formatting, and your growing
+   list of voice rules (learned over time from your feedback on real posts) and builds a single `REVIEW.md`.
+3. **Fill browser drafts and stop (`fill`):** Opens each platform's composer in a dedicated browser, fills the text,
+   verifies it, screenshots it, and stops so you can make final tweaks and click Post yourself.
+4. **Watch for replies and schedule Shorts:** Polls Bluesky and YouTube via official APIs (plus X/LinkedIn via mailbox
+   notifications), drafts suggested replies for your review, and schedules Shorts via YouTube Data API v3.
+
 ## What it does
 
 - **Holds a plain-text posting queue (`queue/queue.csv` + `queue/<YYYY-MM-DD>/`).** Every post and its first comment
