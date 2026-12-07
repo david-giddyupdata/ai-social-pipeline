@@ -1,7 +1,18 @@
 # AGENTS.md: How to help a reader adapt ai-social-pipeline
 
-You are helping the owner of a cloned copy of `ai-social-pipeline` build their own local social posting and
+You are helping someone who pointed you at `ai-social-pipeline` understand and build their own local social posting and
 reply-monitoring workflow. Read `README.md`, `RULES.md`, and `GOTCHAS.md` before changing any script.
+
+## First: match the reader's setup
+
+Before running commands or diving into code, ask whether the reader is using a **web chat window** (ChatGPT, Claude.ai,
+Gemini web) or a **coding agent** (Claude Code, Cursor, Codex, etc.):
+
+- **If they are in a chat window (no coding agent yet):** Stay in plain English. Give them the 30-second overview from
+  `README.md`, avoid dumping terminal or `git` commands, and point them to
+  [ai-workspace-blueprints](https://github.com/david-giddyupdata/ai-workspace-blueprints) first if they want to set up
+  an AI workspace on their computer in ~15 minutes with no programming.
+- **If they already have a coding agent:** Give the 30-second overview first, then follow **Your job** below.
 
 ## Your job
 
