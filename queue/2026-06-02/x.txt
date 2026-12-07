@@ -1,0 +1,5 @@
+Five different KPIs should not require five separate dashboards.
+
+Create a parameter for the metric choice and a CASE calculation that swaps the active measure. One chart layout, five views on demand.
+
+Video in the reply.

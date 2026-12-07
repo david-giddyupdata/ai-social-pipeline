@@ -1,0 +1,47 @@
+# Never commit secrets, OAuth tokens, or alert state
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+secrets.json
+client_secret*.json
+*_token.json
+*_tokens.json
+*_state.json
+token.json
+token.pickle
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+
+# Runtime logs, private drafts, and generated screenshots
+logs/*
+!logs/.gitkeep
+posts/
+
+# Media files stay out of git
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.avi
+*.m4v
+*.wav
+*.mp3
+*.m4a
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.webp
+
+# Operating system clutter
+Thumbs.db
+.DS_Store
+desktop.ini

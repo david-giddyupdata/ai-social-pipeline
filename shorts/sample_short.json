@@ -1,0 +1,13 @@
+{
+  "file": "sample_short.mp4",
+  "title": "Why your Top 10 filter breaks when you filter #Shorts",
+  "description": "A 35-second walkthrough of why Top N filters run before regular dimension filters, and how promoting a filter to context fixes it.\n\nFull tutorial: https://example.com/tutorials/top-n-context-filter\nFree practice files: https://example.com/practice-files\n\n#DataAnalytics #BusinessIntelligence #Shorts",
+  "tags": [
+    "data analytics",
+    "top n filter",
+    "context filter",
+    "business intelligence"
+  ],
+  "publish_at": "2026-06-08T07:00:00-05:00",
+  "comment": "Full tutorial and free practice files:\nVideo: https://example.com/tutorials/top-n-context-filter\nPractice files: https://example.com/practice-files"
+}

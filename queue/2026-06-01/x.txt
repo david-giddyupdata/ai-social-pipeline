@@ -1,0 +1,5 @@
+A horizontal bar chart makes long category labels easy to read.
+
+Put a measure on Columns and a dimension on Rows, then sort descending so the largest values sit at the top. One glance tells the story without tilted text.
+
+Video in the reply.

@@ -1,0 +1,14 @@
+# Python 3.11 or newer.
+# Offline queue review, --dry-run previews, build_repo.py, and Bluesky reply monitoring
+# require Python's standard library only. Install the packages below for the channels you enable.
+
+# Browser composer fills (morning_posts.py fill/comment, linkedin_compose.py)
+playwright>=1.50.0
+
+# YouTube Data API v3 (upload_short.py, youtube_comment_alert.py)
+google-api-python-client>=2.150.0
+google-auth>=2.35.0
+google-auth-oauthlib>=1.2.0
+
+# Optional: SMS expiry reminder in social_reply_alert.py (AWS End User Messaging)
+# boto3>=1.35.0

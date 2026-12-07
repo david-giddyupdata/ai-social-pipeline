@@ -1,0 +1,9 @@
+Common problem in BI tools: a Top 10 list drops to two or three rows as soon as someone adds a filter.
+
+Why: Top N filters run before regular dimension filters. Your chart finds the global Top 10 first, then throws away whichever rows do not match the filter.
+
+The fix: promote the filter to a context filter (or rank inside the filtered view with a table calculation). Now the filter runs first, and Top 10 picks ten real winners from what remains.
+
+See the first comment for the video walkthrough and the free practice files.
+
+#DataAnalytics #BusinessIntelligence #DataVisualization

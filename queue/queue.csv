@@ -1,0 +1,6 @@
+date,channel,kind,slug,video_id,text_file,reply_file,status,posted_url,notes
+2026-06-01,linkedin,tutorial,sample-top-n-context-filter,SAMPLE_VID_01,2026-06-01/linkedin.txt,2026-06-01/linkedin_comment.txt,draft,,Sample Day 1: Top N with a Context Filter (LinkedIn tutorial)
+2026-06-01,x,tutorial,sample-horizontal-bar-chart,SAMPLE_VID_02,2026-06-01/x.txt,2026-06-01/x_reply.txt,draft,,Sample Day 1: Horizontal Bar Chart (X thread)
+2026-06-01,bsky,tutorial,sample-horizontal-bar-chart,SAMPLE_VID_02,2026-06-01/bsky.txt,2026-06-01/bsky_reply.txt,draft,,Sample Day 1: Horizontal Bar Chart (Bluesky thread)
+2026-06-02,x,tutorial,sample-dynamic-kpi-parameter,SAMPLE_VID_03,2026-06-02/x.txt,2026-06-02/x_reply.txt,draft,,Sample Day 2: Switch Metrics with a Parameter (X thread)
+2026-06-02,bsky,tutorial,sample-dynamic-kpi-parameter,SAMPLE_VID_03,2026-06-02/bsky.txt,2026-06-02/bsky_reply.txt,draft,,Sample Day 2: Switch Metrics with a Parameter (Bluesky thread)
