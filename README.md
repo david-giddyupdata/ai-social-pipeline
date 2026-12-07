@@ -68,6 +68,13 @@ post" and focuses the draft editor; it never clicks Post. Even so, browser autom
 if you need zero-risk LinkedIn publishing, use LinkedIn's official Marketing/Community Management API or an approved
 third-party scheduler instead.
 
+> **Only on LinkedIn, or not using a coding agent yet?** You do not need Bluesky, Git, Python, or browser automation to
+> use the core idea here. Paste one of your notes or lessons into ChatGPT, Claude, or Gemini, draft a post using the
+> Problem -> Why -> The fix pattern in `RULES.md`, edit it into your own voice, ask the AI to record your edits as a
+> growing rules list, and copy-paste the finished post into LinkedIn yourself (zero account risk). When you want a
+> local folder that remembers your rules without coding, start with
+> [ai-workspace-blueprints](https://github.com/david-giddyupdata/ai-workspace-blueprints) (~15 minutes, no programming).
+
 ## Start with one channel: Bluesky (from scratch in 10 minutes)
 
 Bluesky is the fastest way to prove the workflow end to end because its monitoring API is official, free, and needs

@@ -9,10 +9,16 @@ Before running commands or diving into code, ask whether the reader is using a *
 Gemini web) or a **coding agent** (Claude Code, Cursor, Codex, etc.):
 
 - **If they are in a chat window (no coding agent yet):** Stay in plain English. Give them the 30-second overview from
-  `README.md`, avoid dumping terminal or `git` commands, and point them to
+  `README.md`, avoid dumping terminal or `git` commands, reassure them they do **not** need to install Python, Git, or
+  any developer tools on day one, and point them to
   [ai-workspace-blueprints](https://github.com/david-giddyupdata/ai-workspace-blueprints) first if they want to set up
-  an AI workspace on their computer in ~15 minutes with no programming.
+  an AI workspace on their computer in ~15 minutes with no programming. For LinkedIn-only readers who want zero account
+  risk, suggest starting with the manual copy-paste + `RULES.md` feedback loop right inside chat or a local workspace
+  (skipping browser automation entirely).
 - **If they already have a coding agent:** Give the 30-second overview first, then follow **Your job** below.
+- **Keep the first 30-second rundown jargon-free:** Translate tool and technical terms into plain English first (for
+  example, "simple schedule file" instead of CSV, "length limits" instead of grapheme counts, "post draft box" instead
+  of CDP composer), and name specific tools only when the reader asks or is ready to run them.
 
 ## Your job
 
